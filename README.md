@@ -4,7 +4,7 @@ A side project that practices building ETL and ELT data pipelines called health_
 # Source data from Our World in Data
 ![Health Spending Chart](source_web.png)
 
-### Health expenditure per capita - Total – OECD
+### [Health expenditure per capita - Total – OECD](https://ourworldindata.org/grapher/health-expenditure-and-financing-per-capita)
 Health expenditure in total divided by population.
 Last updated: August 27, 2026  
 Next expected update: August 2027  
